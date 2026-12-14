@@ -3,19 +3,21 @@ GEM
   specs:
     diff-lcs (1.4.4)
     erubis (2.7.0)
-    excon (0.85.0)
+    excon (1.5.0)
+      logger
     heroics (0.1.2)
       erubis (~> 2.0)
       excon
       moneta
       multi_json (>= 1.9.2)
       webrick
-    heroku_hatchet (7.3.4)
-      excon (~> 0)
+    heroku_hatchet (9.0.0)
+      excon (< 2)
+      parallel (>= 1.10, < 3)
       platform-api (~> 3)
       rrrretry (~> 1)
       thor (~> 1)
-      threaded (~> 0)
+    logger (1.7.0)
     moneta (1.0.0)
     multi_json (1.15.0)
     parallel (1.19.2)
@@ -48,7 +50,6 @@ GEM
     rspec-support (3.9.3)
     sem_version (2.0.1)
     thor (1.1.0)
-    threaded (0.0.4)
     webrick (1.7.0)
 
 PLATFORMS
